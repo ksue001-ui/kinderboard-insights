@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-20",
   "articles": [
+    {
+      "id": "weekly-20261120-learning-followthrough",
+      "periodStart": "2026-11-13",
+      "title": "연수에서 배운 것을 교실의 질문으로 이어가기",
+      "deck": "학회 참여 안내를 바탕으로 생각해 보는 학습 선택과 이후의 동료 교류",
+      "topic": "교사 전문성",
+      "kind": "기관 실무 안내",
+      "age": "교사·기관 운영자",
+      "access": "공개 본문 확인",
+      "issue": "NAEYC Blog",
+      "published": "2026.11.17",
+      "reviewed": "2026.11.20",
+      "edition": "weekly-20261120",
+      "color": "reflect",
+      "sourceTitle": "Your First NAEYC Annual Conference: A Guide to Making the Most of It",
+      "sourceLabel": "[S1] 연례학회 첫 참가자 안내",
+      "author": "개인 저자 미확인",
+      "publication": "NAEYC Blog",
+      "url": "https://www.naeyc.org/resources/blog/guide-for-annual-conference-2026",
+      "limit": "행사 참여 안내이며 교육 효과 연구가 아닙니다. 국내 적용은 자체 제안으로, 미국 이수 인정과 국내 연수 인정은 별개입니다.",
+      "audience": [
+        "유치원",
+        "어린이집"
+      ],
+      "tags": [
+        "Teacher Professional Development",
+        "Teacher Workflow",
+        "AI/Digital"
+      ],
+      "summary": [
+        "담당 연령과 역할에 맞춰 학습 기회를 선택하고, 행사 이후 전문직 공동체와 교류할 경로를 안내합니다."
+      ],
+      "overview": [
+        "11월 17일 공개된 NAEYC의 첫 학회 참가자 안내입니다. 참여 준비와 이후 연결을 함께 다루지만, 그 방식이 교육의 질을 높였다는 효과평가 결과를 제시한 글은 아닙니다."
+      ],
+      "interpretation": [
+        "우리 현장에서는 연수에 앞서 해결할 질문 하나를 정하고, 이후 실제로 시도한 장면을 동료와 돌아보는 방식으로 참고할 수 있습니다. 이는 NAEYC의 국내 공식 권고가 아닌 자체 해석입니다."
+      ],
+      "practice": [
+        "자신의 담당 연령과 일과에 맞는 적용 질문을 정합니다.",
+        "비식별 사례에서 시도한 지원과 이후 반응을 구분해 살펴봅니다.",
+        "추가 기록이 부담이 되는지, 다음 지원 판단에 도움이 되는지 확인합니다."
+      ],
+      "applications": {
+        "유치원": "3~5세 놀이에서 교사가 제공한 지원과 유아의 반응을 하나의 사례로 돌아보는 자체 제안입니다.",
+        "어린이집": "0~2세는 돌봄·비언어 신호와 성인의 반응, 3~5세는 놀이와 일과 맥락을 구분하고 협의시간을 확인하는 자체 제안입니다."
+      },
+      "minutes": 3
+    },
     {
       "id": "weekly-20261113-educator-participation",
       "periodStart": "2026-11-06",
@@ -404,6 +453,21 @@
     }
   ],
   "weekly": [
+    {
+      "id": "weekly-20261120",
+      "periodStart": "2026-11-13",
+      "periodEnd": "2026-11-19",
+      "label": "11.13–11.19",
+      "period": "2026.11.13 – 2026.11.19",
+      "date": "2026.11.20",
+      "title": "연수 이후 현장 적용과 동료 교류",
+      "description": "신규 발행 안내 1건을 확인했습니다. 가을호 Guided Play·첫 정책 참여 조언 2건은 이번에 개별 본문 접근을 재확인한 배경 자료이며 신규 발행이 아닙니다. 기존 특별 읽기 해설을 연결하며 회원 자료 전체의 접근을 보증하지 않습니다.",
+      "ids": [
+        "weekly-20261120-learning-followthrough",
+        "guided-play",
+        "teacher-voice"
+      ]
+    },
     {
       "id": "weekly-20261113",
       "label": "11.06–11.12",
