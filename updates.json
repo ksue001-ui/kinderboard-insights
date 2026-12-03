@@ -1,7 +1,101 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-04",
   "articles": [
+    {
+      "id": "weekly-20261204-curriculum-implementation",
+      "periodStart": "2026-11-27",
+      "title": "교육과정 실행의 조건을 함께 살펴보기",
+      "deck": "겨울호에서 발견한 교육과정 실행 논점. 발행일은 미확인이며 12월 4일 확인했습니다.",
+      "topic": "놀이·교육과정",
+      "kind": "편집자 소개",
+      "age": "영아·유아·초등 초기 교육자",
+      "access": "공개 웹에서 본문 확인 · 회원 프로필 미검증",
+      "issue": "Young Children Winter 2026, 81(4)",
+      "published": "Winter 2026 · 개별 발행일 미확인",
+      "reviewed": "2026.12.04",
+      "edition": "weekly-20261204",
+      "color": "reflect",
+      "sourceTitle": "A High-Quality Curriculum: What Does It Take to Implement?",
+      "sourceLabel": "[S1] 교육과정 실행 특집 개요",
+      "author": "Annie Moses",
+      "publication": "NAEYC Young Children",
+      "url": "https://www.naeyc.org/resources/pubs/yc/winter2026/high-quality-curriculum",
+      "limit": "정확한 공개·수정일은 미확인입니다. 새 실험의 효과 보고가 아니며 국내 전 연령으로 일반화하지 않습니다. 공개 웹에서 읽힌 범위와 회원 인증 성공은 별개입니다.",
+      "audience": [
+        "유치원",
+        "어린이집"
+      ],
+      "tags": [
+        "교육과정",
+        "교사 판단"
+      ],
+      "minutes": 2,
+      "summary": [
+        "교육과정이 실제로 실행되는 관계와 지원 조건을 강조하는 편집자 소개입니다."
+      ],
+      "overview": [
+        "교육과정이 실제로 실행되는 관계와 지원 조건을 강조하는 편집자 소개입니다. 새롭게 발견한 날짜를 발행일로 처리하지 않습니다."
+      ],
+      "interpretation": [
+        "다음은 자체 적용 해석입니다. 계획을 바꾸었는지뿐 아니라 어떤 관찰과 목적을 근거로 조정했는지 살펴보면 동료와 다음 지원을 논의할 수 있습니다. 원문이 제시한 국내 공식 의무는 아닙니다."
+      ],
+      "practice": [
+        "비식별 사례 하나에서 관찰 사실과 교사의 해석을 구분합니다.",
+        "조정 이유와 다음 확인 사항을 검토하고 추가 기록 부담도 확인합니다."
+      ],
+      "applications": {
+        "유치원": "3~5세 놀이 흐름과 교사 지원을 사례협의에서 살펴보는 자체 제안입니다.",
+        "어린이집": "유아반의 놀이·일과와 영아반의 돌봄·비언어 반응을 구분합니다. 초등 초기 사례를 영아의 발달 기대치로 옮기지 않습니다."
+      }
+    },
+    {
+      "id": "weekly-20261204-dap-adaptation",
+      "periodStart": "2026-11-27",
+      "title": "교육과정의 취지를 지키면서 상황에 맞게 조정하기",
+      "deck": "겨울호에서 발견한 교육과정 실행 논점. 발행일은 미확인이며 12월 4일 확인했습니다.",
+      "topic": "놀이·교육과정",
+      "kind": "문헌·사례 실천 해설",
+      "age": "영아·유아·초등 초기 교육자",
+      "access": "공개 웹에서 본문 확인 · 회원 프로필 미검증",
+      "issue": "Young Children Winter 2026, 81(4)",
+      "published": "Winter 2026 · 개별 발행일 미확인",
+      "reviewed": "2026.12.04",
+      "edition": "weekly-20261204",
+      "color": "reflect",
+      "sourceTitle": "DAP as a Guide to Implementing High-Quality Curricula",
+      "sourceLabel": "[S2] DAP 기반 교육과정 실행",
+      "author": "Susan Friedman",
+      "publication": "NAEYC Young Children",
+      "url": "https://www.naeyc.org/resources/pubs/yc/winter2026/DAP-guide-implementing-high-quality-curricula",
+      "limit": "정확한 공개·수정일은 미확인입니다. 새 실험의 효과 보고가 아니며 국내 전 연령으로 일반화하지 않습니다. 공개 웹에서 읽힌 범위와 회원 인증 성공은 별개입니다.",
+      "audience": [
+        "유치원",
+        "어린이집"
+      ],
+      "tags": [
+        "교육과정",
+        "교사 판단"
+      ],
+      "minutes": 2,
+      "summary": [
+        "교육과정의 취지 유지와 개별 맥락에 맞춘 조정을 함께 설명하는 실천 해설입니다."
+      ],
+      "overview": [
+        "교육과정의 취지 유지와 개별 맥락에 맞춘 조정을 함께 설명하는 실천 해설입니다. 새롭게 발견한 날짜를 발행일로 처리하지 않습니다."
+      ],
+      "interpretation": [
+        "다음은 자체 적용 해석입니다. 계획을 바꾸었는지뿐 아니라 어떤 관찰과 목적을 근거로 조정했는지 살펴보면 동료와 다음 지원을 논의할 수 있습니다. 원문이 제시한 국내 공식 의무는 아닙니다."
+      ],
+      "practice": [
+        "비식별 사례 하나에서 관찰 사실과 교사의 해석을 구분합니다.",
+        "조정 이유와 다음 확인 사항을 검토하고 추가 기록 부담도 확인합니다."
+      ],
+      "applications": {
+        "유치원": "3~5세 놀이 흐름과 교사 지원을 사례협의에서 살펴보는 자체 제안입니다.",
+        "어린이집": "유아반의 놀이·일과와 영아반의 돌봄·비언어 반응을 구분합니다. 초등 초기 사례를 영아의 발달 기대치로 옮기지 않습니다."
+      }
+    },
     {
       "id": "weekly-20261120-learning-followthrough",
       "periodStart": "2026-11-13",
@@ -453,6 +547,28 @@
     }
   ],
   "weekly": [
+    {
+      "id": "weekly-20261204",
+      "periodStart": "2026-11-27",
+      "periodEnd": "2026-12-03",
+      "label": "11.27–12.03",
+      "period": "2026.11.27 – 2026.12.03",
+      "date": "2026.12.04",
+      "title": "겨울호 발견: 교육과정의 실행을 돕는 교사 판단",
+      "description": "YC 현재호가 겨울호로 바뀐 것을 확인했습니다. 개별 발행일 미확인·12월 4일 최초 발견인 두 글을 보완 해설하며 기간 내 신규로 집계하지 않습니다. 11월 월말 보완과 중첩된 날짜는 재집계하지 않습니다. 회원 프로필 확인은 도구 이용 잔액 부족으로 실행되지 않았으며 공개 웹에서 읽힌 두 본문만 해설합니다.",
+      "ids": [
+        "weekly-20261204-curriculum-implementation",
+        "weekly-20261204-dap-adaptation"
+      ],
+      "pending": [
+        {
+          "title": "[S3] 아동의 전문성을 존중하는 교실 사례 / Voices of Practitioners. When Bad Bunny Walked into My Classroom: Honoring Children’s Expertise",
+          "url": "https://www.naeyc.org/resources/pubs/yc/winter2026/voice-of-practitioners",
+          "published": "Winter 2026 · 개별 발행일 미확인",
+          "note": "12.04 도입·본문 일부만 확인. 전체 검토 미완료로 상세 해설 보류."
+        }
+      ]
+    },
     {
       "id": "weekly-20261130-supplement",
       "periodStart": "2026-11-27",
