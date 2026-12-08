@@ -66,3 +66,5 @@
  .edition-heading-with-views .page-heading>.eyebrow{padding-right:0}
 }
 @media print{.view-count{display:none!important}}
+
+.view-count-badge{display:block;height:20px;width:auto}.view-count [data-view-number]{display:inline-flex;align-items:center;min-height:20px}
